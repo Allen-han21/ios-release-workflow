@@ -1,0 +1,21 @@
+# fastlane 민감 정보
+fastlane/.env
+fastlane/AuthKey*.p8
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/metadata
+
+# Ruby
+.bundle
+vendor/bundle
+
+# macOS
+.DS_Store
+*.swp
+
+# IDE
+.idea/
+*.xcworkspace
+*.xcuserstate
